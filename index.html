@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>منصة التوجيه التربوي 2026 — محمد العشيري</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=Cairo:wght@400;600;700;900&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ══ LANDING ══ -->
+<div id="s-land" class="screen active">
+  <div class="l-grid"></div>
+  <div class="glow g1"></div><div class="glow g2"></div><div class="glow g3"></div><div class="glow g4"></div>
+  <div class="l-inner">
+    <div class="ma-badge">🇲🇦 المملكة المغربية — مركز الامتحانات والمباريات</div>
+    <h1 class="l-title">منصة التحضير<br><span class="grad">لمباراة التوجيه التربوي 2026</span></h1>
+    <p class="l-sub">أسئلة QCM + تمارين سيكوتقنية — كل شيء مستقى من المراجع المعتمدة — التصحيح بعد إنهاء السلسلة</p>
+    <div class="tutor-card">
+      <div class="tutor-av">👨‍🏫</div>
+      <div><div class="tutor-name">محمد العشيري</div><div class="tutor-role">أستاذ التعليم الابتدائي — مديرية سيدي قاسم</div></div>
+    </div>
+    <div class="stats-row">
+      <div class="sp"><div class="num">80</div><div class="lbl">سؤال QCM</div></div>
+      <div class="sp"><div class="num">50</div><div class="lbl">تمرين سيكوتقني</div></div>
+      <div class="sp"><div class="num">4</div><div class="lbl">محاور</div></div>
+      <div class="sp"><div class="num">4</div><div class="lbl">مراجع علمية</div></div>
+    </div>
+    <div class="cta-row">
+      <button class="btn btn-g" onclick="show('s-dash')">🔍 استعراض المنصة</button>
+      <button class="btn btn-p" onclick="openModal()">🚀 ابدأ الاختبار</button>
+    </div>
+    <div class="axes-prev">
+      <div class="ap c0">
+        <div class="ap-icon">🧠</div>
+        <div class="ap-title">سيكولوجية التربية</div>
+        <div class="ap-sub">نظريات التعلم والنمو</div>
+        <div class="ap-count">25 سؤال</div>
+      </div>
+      <div class="ap c1">
+        <div class="ap-icon">📊</div>
+        <div class="ap-title">آليات تتبع المسار</div>
+        <div class="ap-sub">القياس والتقويم</div>
+        <div class="ap-count">22 سؤال</div>
+      </div>
+      <div class="ap c2">
+        <div class="ap-icon">⚖️</div>
+        <div class="ap-title">الأخلاقيات والضوابط</div>
+        <div class="ap-sub">المهنة والممارسة</div>
+        <div class="ap-count">13 سؤال</div>
+      </div>
+      <div class="ap c3">
+        <div class="ap-icon">🔢</div>
+        <div class="ap-title">السيكوتقني</div>
+        <div class="ap-sub">المنطق والتسلسل والانتباه</div>
+        <div class="ap-count">80 تمرين</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ DASHBOARD ══ -->
+<div id="s-dash" class="screen">
+  <nav class="top-nav">
+    <div class="nav-brand">
+      <div class="brand-ico">🎓</div>
+      <div><div class="brand-t">توجيه تربوي 2026</div><div class="brand-s">منصة التحضير</div></div>
+    </div>
+    <div class="nav-tutor"><span>👨‍🏫</span>
+      <div><div class="nt-n">محمد العشيري</div><div class="nt-r">مديرية سيدي قاسم</div></div>
+    </div>
+    <div class="nav-acts">
+      <button class="nbtn nb-g" onclick="show('s-land')">الرئيسية</button>
+      <button class="nbtn nb-g" onclick="show('s-sum')" style="background:rgba(21,101,192,.1);color:var(--info)">📚 ملخصات</button>
+      <button class="nbtn nb-g" onclick="show('s-psy')" style="background:rgba(230,81,0,.1);color:var(--ax3)">🔢 السيكوتقني</button>
+      <button class="nbtn nb-p" onclick="openModal()">🚀 اختبار جديد</button>
+    </div>
+  </nav>
+  <div class="dbody">
+    <div class="welcome">
+      <div class="wb-deco">🎓</div>
+      <div class="wt"><h2>لوحة تحكم المتعلم</h2><p>تابع تقدمك في المحاور الأربعة واستعد للمباراة</p></div>
+      <div class="ring-wrap">
+        <svg width="68" height="68" class="ring-svg">
+          <circle class="r-track" cx="34" cy="34" r="28"/>
+          <circle class="r-prog" cx="34" cy="34" r="28" stroke-dasharray="176" stroke-dashoffset="70"/>
+          <text class="r-lbl" x="34" y="34" font-size="12">60%</text>
+        </svg>
+        <div class="ring-sub">الإتمام الكلي</div>
+      </div>
+    </div>
+    <div class="kpi-row">
+      <div class="kpi"><div class="kpi-ic">✅</div><div class="kpi-v">0</div><div class="kpi-l">سؤال مُجاب</div></div>
+      <div class="kpi"><div class="kpi-ic">🎯</div><div class="kpi-v">—</div><div class="kpi-l">معدل الصواب</div></div>
+      <div class="kpi"><div class="kpi-ic">🔢</div><div class="kpi-v">0</div><div class="kpi-l">تمرين سيكوتقني</div></div>
+      <div class="kpi"><div class="kpi-ic">⏱️</div><div class="kpi-v">0</div><div class="kpi-l">اختبارات مكتملة</div></div>
+      <div class="kpi"><div class="kpi-ic">⭐</div><div class="kpi-v">0</div><div class="kpi-l">نقاط XP</div></div>
+    </div>
+    <div class="sec-t">الإجراءات السريعة</div>
